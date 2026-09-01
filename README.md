@@ -9,4 +9,6 @@ A lightweight, portable Base64 Encoder/Decoder with a clean WinForms GUI for Win
 - ⌨️ **Keyboard Friendly:** Full `Ctrl+A` and shortcut support.
 
 
-![description](https://github.com/Varkalion/B64Codec/blob/main/Screenshot.png?raw=true)
+<p align="center">
+  <img src="https://github.com/Varkalion/B64Codec/blob/main/Screenshot.png" alt="B64Codec">
+</p>
